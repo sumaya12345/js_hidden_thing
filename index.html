@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg">
+     <div class="header">
+        <div id="icon2" class="icon2">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+  <div id="menn" class="menu">
+    <h1>Menu</h1>
+  </div>
+  <div id="icons" class="icons">
+    <i class="fa-solid fa-bars"></i>
+  </div>
+     </div>
+   <div class="cadan">
+     <div class="bg22">
+        <div class="ic2">
+            <i class="fa-solid fa-house"></i>
+        </div>
+        <div id="message" class="txt">
+            <h1>Home</h1>
+        </div>
+     </div>
+     <div class="bg22">
+        <div class="ic2">
+            <i class="fa-solid fa-user"></i>
+        </div>
+        <div id="messe"  class="txt" >
+            <h1>Profile</h1>
+        </div>
+     </div>
+     <div class="bg22">
+        <div class="ic2">
+            <i class="fa-solid fa-gears"></i>
+        </div>
+        <div id="messag" class="txt" >
+            <h1>Setting</h1>
+        </div>
+     </div>
+     <div class="bg22">
+        <div class="ic2">
+
+            <i class="fa-solid fa-house"></i>
+
+        </div>
+        <div id="mess" class="txt">
+            <h1>Message</h1>
+        </div>
+     </div>
+     <div class="bg22">
+        <div class="ic2">
+            <i class="fa-solid fa-arrow-right-from-bracket"></i>
+        </div>
+        <div id="messa" class="txt">
+            <h1>Logout</h1>
+        </div>
+     </div>
+     </div>
+    </div>
+
+    <script>
+ const icons = document.querySelector("#icons")
+ const menn = document.querySelector("#menn")
+ const message = document.querySelector("#message")
+ const messe = document.querySelector("#messe")
+ const messag = document.querySelector("#messag")
+ const mess = document.querySelector("#mess")
+ const messa = document.querySelector("#messa")
+ const icon2 = document.querySelector("#icon2")
+
+ console.log(icons,menn , message,messe, messag,mess,messa,icon2)
+
+
+ icons.addEventListener("click",()=>{
+    icons.style.display="none"
+    icon2.style.display="block"
+    menn.style.display = "none"
+    message.style.display = "none"
+    messe.style.display = "none"
+    messag.style.display = "none"
+    mess.style.display = "none"
+    messa.style.display = "none"
+
+ })
+ 
+
+  icon2.addEventListener("click",()=>{
+    icon2.style.display="none"
+    icons.style.display="block"
+    menn.style.display = "block"
+    message.style.display = "block"
+    messe.style.display = "block"
+    messag.style.display = "block"
+    mess.style.display = "block"
+    messa.style.display = "block"
+ })
+    </script>
+</body>
+</html>
